@@ -23,7 +23,7 @@ from qfed.instruments import Instrument, Satellite
 from qfed.emissions import Emissions
 from qfed import fire
 from qfed import VERSION
-from qfed.scaletov2 import apply_regional_scaling
+from qfed.scale import apply_regional_scaling
 
 
 def parse_arguments(default, version):

@@ -24,9 +24,9 @@ enhance_gas_factor:
 satscale:
     myd: 1
     mod: 1
-    vj2: 0.5800
-    vj1: 0.6731
-    vnp: 0.7033
+    vj2: 0.5806
+    vj1: 0.6233
+    vnp: 0.6762
 
 # biome level anchoring is no longer used and is therefore set to 1 
 # until emissions.py is update to remove these fields
